@@ -1,0 +1,15 @@
+{
+  "name": "ghitota-text-utils",
+  "version": "1.0.0",
+  "description": "A simple text utilities module",
+  "main": "index.js",
+  "keywords": [
+    "text",
+    "utils",
+    "string",
+    "npm"
+  ],
+  "author": "Ghita",
+  "license": "MIT"
+}
+
